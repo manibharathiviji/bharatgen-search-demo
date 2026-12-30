@@ -10,6 +10,8 @@ an open embedding model (1.42B parameters, Apache 2.0) for English plus the 22 s
 languages. This is **search, not a chatbot**: it does not write answers. It shows the source passage so
 you can check it yourself.
 
+**The video:** https://youtu.be/dot6PQy0vMQ
+
 ## Results from my recorded run
 
 30 Dec 2026, free Google Colab (Tesla T4), one run, model commit `96ba7c9b`. Full printed output: [RESULTS.md](RESULTS.md).
