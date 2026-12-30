@@ -1,0 +1,94 @@
+{
+  "document": "sample-scholarship-circular.pdf",
+  "note": "Translations were machine-drafted. Have a native speaker check every Tamil, Hindi, Telugu and Malayalam line before filming. expected_page is the physical PDF page.",
+  "queries": [
+    {
+      "id": "last_date",
+      "expected_page": 4,
+      "text": {
+        "en": "What is the last date to apply?",
+        "ta": "விண்ணப்பிக்க கடைசி தேதி என்ன?",
+        "hi": "आवेदन करने की आख़िरी तारीख क्या है?",
+        "te": "దరఖాస్తు చేయడానికి చివరి తేదీ ఏమిటి?",
+        "ml": "അപേക്ഷിക്കാനുള്ള അവസാന തീയതി എന്നാണ്?"
+      }
+    },
+    {
+      "id": "eligibility",
+      "expected_page": 2,
+      "text": {
+        "en": "Who can apply for this scholarship?",
+        "ta": "இந்த உதவித்தொகைக்கு யார் விண்ணப்பிக்கலாம்?",
+        "hi": "इस छात्रवृत्ति के लिए कौन आवेदन कर सकता है?",
+        "te": "ఈ స్కాలర్‌షిప్‌కు ఎవరు దరఖాస్తు చేయవచ్చు?",
+        "ml": "ഈ സ്കോളർഷിപ്പിന് ആർക്കൊക്കെ അപേക്ഷിക്കാം?"
+      }
+    },
+    {
+      "id": "documents",
+      "expected_page": 5,
+      "text": {
+        "en": "Which documents do I need to upload?",
+        "ta": "எந்த ஆவணங்களை பதிவேற்ற வேண்டும்?",
+        "hi": "मुझे कौन-कौन से दस्तावेज़ अपलोड करने होंगे?",
+        "te": "నేను ఏ పత్రాలు అప్‌లోడ్ చేయాలి?",
+        "ml": "ഏതൊക്കെ രേഖകൾ അപ്‌ലോഡ് ചെയ്യണം?"
+      }
+    },
+    {
+      "id": "amount",
+      "expected_page": 6,
+      "text": {
+        "en": "How much scholarship money will I get?",
+        "ta": "எனக்கு எவ்வளவு உதவித்தொகை கிடைக்கும்?",
+        "hi": "मुझे कितनी छात्रवृत्ति राशि मिलेगी?",
+        "te": "నాకు ఎంత స్కాలర్‌షిప్ డబ్బు వస్తుంది?",
+        "ml": "എനിക്ക് എത്ര സ്കോളർഷിപ്പ് തുക ലഭിക്കും?"
+      }
+    },
+    {
+      "id": "helpdesk",
+      "expected_page": 7,
+      "text": {
+        "en": "How can I contact the helpdesk?",
+        "ta": "உதவி மையத்தை எப்படி தொடர்பு கொள்வது?",
+        "hi": "हेल्पडेस्क से कैसे संपर्क करें?",
+        "te": "హెల్ప్‌డెస్క్‌ను ఎలా సంప్రదించాలి?",
+        "ml": "ഹെൽപ്ഡെസ്കുമായി എങ്ങനെ ബന്ധപ്പെടാം?"
+      }
+    },
+    {
+      "id": "how_to_apply",
+      "expected_page": 3,
+      "text": {
+        "en": "How do I apply online?",
+        "ta": "ஆன்லைனில் எப்படி விண்ணப்பிப்பது?",
+        "hi": "ऑनलाइन आवेदन कैसे करें?",
+        "te": "ఆన్‌లైన్‌లో ఎలా దరఖాస్తు చేయాలి?",
+        "ml": "ഓൺലൈനായി എങ്ങനെ അപേക്ഷിക്കാം?"
+      }
+    },
+    {
+      "id": "selection_list",
+      "expected_page": 8,
+      "text": {
+        "en": "When will the list of selected students be published?",
+        "ta": "தேர்ந்தெடுக்கப்பட்ட மாணவர்களின் பட்டியல் எப்போது வெளியிடப்படும்?",
+        "hi": "चयनित छात्रों की सूची कब जारी होगी?",
+        "te": "ఎంపికైన విద్యార్థుల జాబితా ఎప్పుడు విడుదల అవుతుంది?",
+        "ml": "തിരഞ്ഞെടുക്കപ്പെട്ട വിദ്യാർത്ഥികളുടെ പട്ടിക എപ്പോൾ പ്രസിദ്ധീകരിക്കും?"
+      }
+    },
+    {
+      "id": "purpose",
+      "expected_page": 1,
+      "text": {
+        "en": "What is the purpose of this scholarship?",
+        "ta": "இந்த உதவித்தொகையின் நோக்கம் என்ன?",
+        "hi": "इस छात्रवृत्ति का उद्देश्य क्या है?",
+        "te": "ఈ స్కాలర్‌షిప్ ఉద్దేశం ఏమిటి?",
+        "ml": "ഈ സ്കോളർഷിപ്പിന്റെ ലക്ഷ്യം എന്താണ്?"
+      }
+    }
+  ]
+}

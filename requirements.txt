@@ -1,0 +1,14 @@
+# Runtime dependencies for app.py and search_core.py
+#
+# torch: install the build that matches your hardware FIRST, then this file.
+#   NVIDIA GPU (CUDA 12.x):  pip install torch --index-url https://download.pytorch.org/whl/cu124
+#   CPU only:                pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   Google Colab already ships a CUDA build of torch; do not reinstall it there.
+# See https://pytorch.org/get-started/locally/ for the exact command for your setup.
+torch>=2.4
+transformers>=4.57
+huggingface_hub>=0.34
+numpy>=1.26
+pypdf>=5.0
+cryptography>=42  # lets pypdf open AES-encrypted PDFs that have no user password
+streamlit>=1.40

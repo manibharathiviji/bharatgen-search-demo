@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets: never commit tokens
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Embedding cache and model downloads
+.cache/
+embeddings/
+*.npy
+hf_cache/
+
+# Colab / tunnel leftovers
+cloudflared
+*.log

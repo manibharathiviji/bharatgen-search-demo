@@ -1,0 +1,6 @@
+# Tests and sample-PDF generation. These do NOT need torch, transformers or the model.
+numpy>=1.26
+pypdf>=5.0
+pytest>=8.0
+fpdf2>=2.7.9
+nbformat>=5.9
